@@ -1,42 +1,28 @@
-# Hey there! 👋 I'm Madhu
+# Hey there! 👋
 
-### Business Information Systems Graduate | Aspiring Data Analyst
+I'm Madhu, a Business Information Systems graduate with a passion for **Data Analytics and Business Intelligence**.
 
-I'm a Business Information Systems graduate with a strong interest in Data Analytics and Business Intelligence. I enjoy exploring datasets, uncovering meaningful patterns, and transforming raw data into actionable insights that support better business decisions.
-
-I'm passionate about continuous learning, solving problems with data, and building practical projects that connect technical skills with real-world business challenges.
-
----
+I enjoy exploring data, uncovering patterns, and turning raw information into meaningful insights that support better business decisions. I'm particularly interested in solving real-world problems through data analysis, visualization, and analytical thinking.
 
 ### 🔭 What I'm Currently Working On
 
 - Building end-to-end data analytics projects using real-world datasets.
-- Strengthening my SQL and Python skills for data analysis.
-- Developing interactive dashboards and business insights using Power BI.
-- Exploring statistical analysis, data visualization, and business intelligence.
+- Exploring business problems through SQL, Python, and statistical analysis.
+- Developing interactive dashboards and data visualizations.
+- Strengthening my skills in data cleaning, exploratory data analysis, and business intelligence.
 
 ### 🛠️ Tools & Technologies
 
-**Data Analysis & Programming**
-- Python (Pandas, NumPy)
-- SQL
-- PostgreSQL
+**Data Analytics:** SQL, Python, Excel
 
-**Data Visualization & BI**
-- Power BI
-- Tableau
-- Excel
+**Libraries:** Pandas, NumPy, Matplotlib,seaborn
 
-**Tools & Workflow**
-- Git & GitHub
-- Google Colab
-- Jupyter Notebook
-- VS Code
+**Data Visualization:** Power BI, Tableau, Data Studio
 
-### 📫 Let's Connect
+**Databases:** PostgreSQL
 
-I'm always open to connecting with fellow data enthusiasts, collaborating on interesting projects, and exploring opportunities in Data Analytics and Business Intelligence.
+**Tools:** Google Colab, Jupyter Notebook, Git, GitHub, VS Code
 
 ---
 
-*Always learning, building, and turning data into insights.* 🚀
+💡 *Always learning, building, and finding meaningful stories hidden in data.*
