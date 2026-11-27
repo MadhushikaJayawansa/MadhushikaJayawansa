@@ -1,13 +1,13 @@
 <!-- Add your cover image to the repository as assets/github-cover.png -->
 
 <p align="center">
-  <img src="assets/github-cover.png" width="100%" alt="GitHub Profile Cover"/>
+  <img src="media-generation-madhushika-github-banner-meani-0-3dd55bb5-9ce1-43a8-adf1-6b3b1ba802d9.png" width="100%" alt="GitHub Profile Cover"/>
 </p>
 
-<h2 align="center">Hey there! 👋 I'm Madhu</h2>
+<h2 align="center">Hey there! 👋 I'm Madhushika</h2>
 
 <p align="center">
-  Business Information Systems Graduate | Aspiring Data Analyst
+  Business Information Systems Graduate 
 </p>
 
 <p align="center">
@@ -41,6 +41,7 @@ I enjoy exploring datasets, identifying patterns, and solving business problems 
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+[![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=flat-square&logo=google&logoColor=white)](https://lookerstudio.google.com/)
 
 **Libraries & Databases**
 
