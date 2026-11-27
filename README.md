@@ -1,7 +1,7 @@
 <!-- Add your cover image to the repository as assets/github-cover.png -->
 
 <p align="center">
-  <img src="media-generation-madhushika-github-banner-meani-0-3dd55bb5-9ce1-43a8-adf1-6b3b1ba802d9.png" width="100%" alt="GitHub Profile Cover"/>
+  <img src="media-generation-madhushika-github-banner-meani-0-3dd55bb5-9ce1-43a8-adf1-6b3b1ba802d9.png" width="80%" alt="GitHub Profile Cover"/>
 </p>
 
 <h2 align="center">Hey there! 👋 I'm Madhushika</h2>
