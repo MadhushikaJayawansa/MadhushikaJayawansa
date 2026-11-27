@@ -20,8 +20,11 @@
 I'm a Business Information Systems graduate passionate about Data Analytics and Business Intelligence. I turn raw data into clear insights that help teams make smarter decisions.
 
 🔍 I explore datasets, find patterns, and solve business problems
+
 📊 I build interactive dashboards that people actually use
+
 🌱 I'm currently building end-to-end analytics projects with SQL and Python
+
 🎯 I'm looking for Data Analyst / BI Analyst roles
 <br/>
 
@@ -37,7 +40,8 @@ I'm a Business Information Systems graduate passionate about Data Analytics and 
 📁 Featured Projects
 <!-- Replace with your real projects and links -->
 
-🛒 Sales Performance Dashboard · Power BI SQL Interactive dashboard tracking revenue, products, and regions to support business decisions. View Project →
+🛒 Sales Performance Dashboard · Power BI SQL Interactive dashboard tracking revenue, products, and regions to support business decisions. 
+View Project →
 
 👥 Customer Churn Analysis · Python Pandas Explored why customers leave and identified the segments most at risk. View Project →
 
