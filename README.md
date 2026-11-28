@@ -43,7 +43,7 @@ I'm a Business Information Systems graduate passionate about Data Analytics and 
   <tr>
     <td width="50%">
       <h3>🛒Hormuz Shadow Global Shipping Disruption Analysis </h3>
-      <p>Power BI · SQL</p>
+      <p>Python</p>
       <p>The Strait of Hormuz is an important route for global shipping, especially for transporting oil and other energy resources. If access to this route is restricted due to geopolitical disruptions, ships may need to take longer alternative routes, which could increase travel time and fuel costs.</p>
       <a href="https://github.com/MadhushikaJayawansa/Hormuz-Shadow-Global-Shipping-Disruption-Analysis">
         <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white" />
@@ -51,7 +51,7 @@ I'm a Business Information Systems graduate passionate about Data Analytics and 
     </td>
     <td width="50%">
       <h3>👥 Airbnb-Analytics-Project </h3>
-      <p>Python · Pandas</p>
+      <p>Python · Pandas . SQL </p>
       <p>Airbnb marketplace in New York City managers need data-driven insights to understand pricing differences, identify high-demand locations, evaluate listing performance, and explore opportunities to improve their business strategy.</p>
       <a href="https://github.com/MadhushikaJayawansa/Airbnb-Analytics-Project">
         <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white" />
@@ -61,7 +61,7 @@ I'm a Business Information Systems graduate passionate about Data Analytics and 
   <tr>
     <td width="50%">
       <h3>🗄️ The Impact of Influencer Marketing on Brand Loyalty: A Gen Z Consumer Perspective</h3>
-      <p>SQL · PostgreSQL</p>
+      <p>Python .Data Studio . Excel </p>
       <p>This final-year university research project explores the relationship between influencer marketing and brand loyalty among Generation Z consumers.</p>
       <a href="https://github.com/MadhushikaJayawansa/influencer-marketing-brand-loyalty-genz">
         <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white" />
@@ -94,7 +94,9 @@ I'm open to Data Analyst, BI Analyst, and Business Analyst opportunities. If you
 
 <br/>
 
-<a href="www.linkedin.com/in/madhushika-jayawansha"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="jayawansa123s@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="https://public.tableau.com/app/profile/madhushika.jayawansha"><img src="https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white"/></a> <a href="https://www.kaggle.com/madhushikajayawansha"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/madhushika-jayawansha/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a> <a href="mailto:jayawansa123s@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a> <a href="https://public.tableau.com/app/profile/madhushika.jayawansha"><img src="https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white"/></a> <a href="https://www.kaggle.com/madhushikajayawansha"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
 
 <br/><br/>
 
