@@ -37,23 +37,47 @@ I'm a Business Information Systems graduate passionate about Data Analytics and 
 
 <br/>
 
-📁 Featured Projects
-<!-- Replace with your real projects and links -->
 
-🛒 Sales Performance Dashboard · Power BI SQL Interactive dashboard tracking revenue, products, and regions to support business decisions. 
-View Project →
+<h2>📁 Featured Projects</h2>
 
-👥 Customer Churn Analysis · Python Pandas Explored why customers leave and identified the segments most at risk. View Project →
-
-🗄️ SQL Business Case Studies · MySQL PostgreSQL Answered real business questions using joins, CTEs, and window functions. View Project →
-
-<div align="center">
-
-All Projects
-
-</div>
-
-<br/>
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🛒 Sales Performance Dashboard</h3>
+      <p>Power BI · SQL</p>
+      <p>Interactive dashboard tracking revenue, product performance, and regional trends to support business decisions.</p>
+      <a href="YOUR_SALES_PROJECT_REPO">
+        <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+    </td>
+    <td width="50%">
+      <h3>👥 Customer Churn Analysis</h3>
+      <p>Python · Pandas</p>
+      <p>Exploring customer behaviour, identifying churn patterns, and uncovering customer segments at risk.</p>
+      <a href="YOUR_CHURN_PROJECT_REPO">
+        <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🗄️ SQL Business Case Studies</h3>
+      <p>SQL · PostgreSQL</p>
+      <p>Solving business problems through SQL queries, joins, CTEs, aggregations, and window functions.</p>
+      <a href="YOUR_SQL_PROJECT_REPO">
+        <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+    </td>
+    <td width="50%">
+      <h3>📊 More Projects</h3>
+      <p>Data Analytics · Business Intelligence</p>
+      <p>Explore my other projects, experiments, and analytical work.</p>
+      <a href="https://github.com/MadhushikaJayawansa?tab=repositories">
+        <img src="https://img.shields.io/badge/All_Repositories-8957e5?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 📊 GitHub Stats
 <div align="center">
