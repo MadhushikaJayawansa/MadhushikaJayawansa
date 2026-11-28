@@ -71,7 +71,7 @@ I'm a Business Information Systems graduate passionate about Data Analytics and 
       <h3>📊 More Projects</h3>
       <p>Data Analytics · Business Intelligence</p>
       <p>Explore my other projects, experiments, and analytical work.</p>
-      <a href="https://github.com/MadhushikaJayawansa?tab=repositories](https://github.com/MadhushikaJayawansa?tab=repositories">
+      <a href="https://github.com/MadhushikaJayawansa?tab=repositories">
         <img src="https://img.shields.io/badge/All_Repositories-8957e5?style=for-the-badge&logo=github&logoColor=white" />
       </a>
     </td>
